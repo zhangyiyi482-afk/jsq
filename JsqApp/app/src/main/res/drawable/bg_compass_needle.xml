@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:bottom="60dp"
+        android:gravity="center">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/compass_red" />
+            <size
+                android:width="8dp"
+                android:height="60dp" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:top="60dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/compass_gray" />
+            <size
+                android:width="8dp"
+                android:height="60dp" />
+        </shape>
+    </item>
+</layer-list>

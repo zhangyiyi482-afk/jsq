@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_bg"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/green_primary"
+        android:gravity="center"
+        android:text="@string/calculator_title"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="@drawable/bg_display"
+        android:gravity="center_vertical|end"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="0"
+        android:textColor="@color/black"
+        android:textSize="32sp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:alignmentMode="alignBounds"
+        android:columnCount="4"
+        android:padding="4dp"
+        android:rowCount="5"
+        android:useDefaultMargins="true">
+
+        <Button android:id="@+id/btnAC" style="@style/CalcButton" android:text="AC" />
+        <Button android:id="@+id/btnBack" style="@style/CalcButton" android:text="←" />
+        <Button android:id="@+id/btnPercent" style="@style/CalcButton" android:text="%" />
+        <Button android:id="@+id/btnDivide" style="@style/CalcButton" android:text="÷" />
+
+        <Button android:id="@+id/btn7" style="@style/CalcButton" android:text="7" />
+        <Button android:id="@+id/btn8" style="@style/CalcButton" android:text="8" />
+        <Button android:id="@+id/btn9" style="@style/CalcButton" android:text="9" />
+        <Button android:id="@+id/btnMultiply" style="@style/CalcButton" android:text="×" />
+
+        <Button android:id="@+id/btn4" style="@style/CalcButton" android:text="4" />
+        <Button android:id="@+id/btn5" style="@style/CalcButton" android:text="5" />
+        <Button android:id="@+id/btn6" style="@style/CalcButton" android:text="6" />
+        <Button android:id="@+id/btnMinus" style="@style/CalcButton" android:text="-" />
+
+        <Button android:id="@+id/btn1" style="@style/CalcButton" android:text="1" />
+        <Button android:id="@+id/btn2" style="@style/CalcButton" android:text="2" />
+        <Button android:id="@+id/btn3" style="@style/CalcButton" android:text="3" />
+        <Button android:id="@+id/btnPlus" style="@style/CalcButton" android:text="+" />
+
+        <Button android:id="@+id/btnExit" style="@style/CalcButton" android:text="退出" />
+        <Button android:id="@+id/btn0" style="@style/CalcButton" android:text="0" />
+        <Button android:id="@+id/btnDot" style="@style/CalcButton" android:text="." />
+        <Button android:id="@+id/btnEqual" style="@style/CalcButton" android:text="=" />
+
+    </GridLayout>
+
+</LinearLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_bg">
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavigation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:background="@color/white"
+        android:baselineAligned="false"
+        android:elevation="8dp"
+        android:orientation="horizontal"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            style="@style/BottomNavItem">
+
+            <ImageView
+                android:id="@+id/ivNavHome"
+                style="@style/BottomNavIcon"
+                android:contentDescription="@string/nav_home"
+                android:src="@drawable/nav_ic_contact" />
+
+            <TextView
+                android:id="@+id/tvNavHome"
+                style="@style/BottomNavLabel"
+                android:text="@string/nav_home" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navCalculator"
+            style="@style/BottomNavItem">
+
+            <ImageView
+                android:id="@+id/ivNavCalculator"
+                style="@style/BottomNavIcon"
+                android:contentDescription="@string/nav_calculator"
+                android:src="@drawable/nav_ic_calculator" />
+
+            <TextView
+                android:id="@+id/tvNavCalculator"
+                style="@style/BottomNavLabel"
+                android:text="@string/nav_calculator" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navWeather"
+            style="@style/BottomNavItem">
+
+            <ImageView
+                android:id="@+id/ivNavWeather"
+                style="@style/BottomNavIcon"
+                android:contentDescription="@string/nav_weather"
+                android:src="@drawable/nav_ic_weather" />
+
+            <TextView
+                android:id="@+id/tvNavWeather"
+                style="@style/BottomNavLabel"
+                android:text="@string/nav_weather" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navSensor"
+            style="@style/BottomNavItem">
+
+            <ImageView
+                android:id="@+id/ivNavSensor"
+                style="@style/BottomNavIcon"
+                android:contentDescription="@string/nav_sensor"
+                android:src="@drawable/nav_ic_sensor" />
+
+            <TextView
+                android:id="@+id/tvNavSensor"
+                style="@style/BottomNavLabel"
+                android:text="@string/nav_sensor" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
